@@ -1,0 +1,13 @@
+train: C:\Users\khush\Downloads\train.v1i.yolov8\train\images
+val: C:\Users\khush\Downloads\train.v1i.yolov8\valid\images
+test: C:\Users\khush\Downloads\train.v1i.yolov8\test\images
+
+nc: 5
+names: ['bin', 'glass', 'metal', 'paper', 'plastic']
+
+roboflow:
+  workspace: ss-wxwup
+  project: train-2degk
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ss-wxwup/train-2degk/dataset/1pip uninstall torch torchvision torchaudio -y
